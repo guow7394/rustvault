@@ -62,7 +62,6 @@ my-vault/
 
 `scripts/demo.sh` 会在临时目录完成备份、重复备份、列出、恢复和校验；`scripts/benchmark.sh` 用重复大文件生成可复现的时间与空间实验。
 
-报告可通过 `scripts/generate_report.py` 重新生成；演示视频可在安装 Pillow、FFmpeg 且具有 macOS 中文语音 `Tingting` 的环境中通过 `scripts/generate_video.py` 重新生成。
 
 ## 主要依赖与参考
 
