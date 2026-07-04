@@ -2,13 +2,6 @@
 
 RustVault 是一个小型、可解释的增量备份命令行工具。它为每个文件计算 SHA-256，按内容哈希保存对象，并用 JSON 快照记录目录结构。同一份内容无论出现多少次，都只在仓库中保存一次。
 
-## 作业交付物
-
-- 源码与测试：本仓库的 `src/`、`tests/` 和 `Cargo.toml`。
-- 实验报告：`output/pdf/RustVault实验报告.pdf`（提交前填写姓名与学号）。
-- 介绍视频：本地运行 `scripts/generate_video.py` 可生成 `output/video/RustVault演示视频.mp4`；视频文件不纳入 Git 仓库。
-- 可编辑材料：`docs/report.md`、`docs/video-script.md` 及对应生成脚本。
-
 ## 功能
 
 - `backup`：创建目录快照，自动初始化仓库并复用已有对象。
